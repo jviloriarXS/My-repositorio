@@ -9,5 +9,7 @@ int Main(){
     y = x + 2;
     cout << "hello world 2" << endl;
     cout << y << endl;
+    cout << "jose es HOMOFOBICO" << endl;
     return 0;
+    
 }
